@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's Connect!</title>
+    <style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f6f8fb;
+    color: #101828;
+}
+
+/* Main section */
+.contact-section {
+    max-width: 1650px;
+    margin: 0 auto;
+    padding: 0 35px 40px;
+}
+
+/* Main heading */
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 24px;
+    color: #61738f;
+    margin-bottom: 48px;
+    line-height: 1.5;
+}
+
+/* Two-column layout */
+.contact-container {
+    display: grid;
+    grid-template-columns: 0.75fr 1.7fr;
+    gap: 55px;
+    align-items: start;
+}
+
+/* Contact information */
+.contact-info {
+    padding-top: 8px;
+}
+
+.contact-info h2,
+.contact-form-container h2 {
+    font-size: 36px;
+    margin-bottom: 45px;
+    font-weight: 700;
+}
+
+/* Contact details */
+.contact-details {
+    list-style: none;
+    margin-bottom: 42px;
+}
+
+.contact-details li {
+    font-size: 24px;
+    line-height: 1.65;
+    margin-bottom: 2px;
+}
+
+.contact-details a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    color: #10b981;
+}
+
+/* Contact description */
+.contact-description {
+    font-size: 23px;
+    line-height: 1.65;
+}
+
+/* Form card */
+.contact-form-container {
+    background-color: #ffffff;
+    padding: 44px 38px;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+/* Form heading */
+.contact-form-container h2 {
+    margin-bottom: 34px;
+}
+
+/* Form group */
+.form-group {
+    margin-bottom: 26px;
+}
+
+/* Labels */
+.form-group label {
+    display: block;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+/* Input fields */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 22px 18px;
+
+    font-family: inherit;
+    font-size: 23px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+
+    background-color: #ffffff;
+    color: #101828;
+    outline: none;
+}
+
+/* Input focus */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12);
+}
+
+/* Message box */
+.form-group textarea {
+    min-height: 180px;
+    resize: vertical;
+}
+
+/* Submit button */
+button {
+    padding: 20px 30px;
+    border: none;
+    border-radius: 12px;
+
+    background-color: #10b981;
+    color: #052e2b;
+
+    font-size: 22px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #059669;
+    transform: translateY(-2px);
+}
+
+/* Footer note */
+.footer-note {
+    margin: 40px 18px 0;
+    font-size: 23px;
+    line-height: 1.6;
+    color: #61738f;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .contact-info h2 {
+        margin-bottom: 25px;
+    }
+
+    .contact-form-container h2 {
+        font-size: 30px;
+    }
+
+    .contact-details li,
+    .contact-description {
+        font-size: 20px;
+    }
+
+    .footer-note {
+        font-size: 18px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .contact-section {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+        margin-bottom: 30px;
+    }
+
+    .contact-info h2,
+    .contact-form-container h2 {
+        font-size: 27px;
+        margin-bottom: 25px;
+    }
+
+    .contact-details li,
+    .contact-description {
+        font-size: 17px;
+    }
+
+    .contact-details {
+        margin-bottom: 25px;
+    }
+
+    .contact-form-container {
+        padding: 28px 20px;
+        border-radius: 15px;
+    }
+
+    .form-group {
+        margin-bottom: 22px;
+    }
+
+    .form-group label {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .form-group textarea {
+        min-height: 150px;
+    }
+
+    button {
+        font-size: 17px;
+        padding: 15px 20px;
+    }
+
+    .footer-note {
+        font-size: 15px;
+        margin: 28px 0 0;
+    }
+}
+    #navbar{
+            height:30px;
+            display: flex;
+            background-color:#101828;
+            
+            color: aliceblue;
+            justify-content: space-between;
+            padding: 10px 30px;
+            position: sticky;
+            top: 0%;
+        }
+        .navbutton{
+            color: aliceblue;
+            text-decoration: none;
+            margin: 10px;
+            height: auto;
+        }
+           #h{
+    background-color: #101828;
+    color: azure;
+    justify-content: space-between;
+   }   
+  #s{
+    text-align: center;
+     padding-bottom: 70px;
+  }  
+</style>
+</head>
+<body>
+        <div id="navbar">
+        <div>Aayush</div>
+        
+        <div>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.html" class="navbutton">Home</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.1.html" class="navbutton">About</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.2.html" class="navbutton">Skills</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.3.html"  class="navbutton">Projects</a>
+             <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.4.html" class="navbutton">Achivements</a>
+              <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.5.html" class="navbutton">Contact</a>
+     
+
+        </div>
+        </div>
+
+    <section class="contact-section">
+
+        <!-- Heading -->
+        <h1>Let's Connect! ✉️</h1>
+
+        <p class="subtitle">
+            Have an idea or want to talk about technology? Say hello!
+        </p>
+
+        <div class="contact-container">
+
+            <!-- Left Side: Contact Information -->
+            <div class="contact-info">
+
+                <h2>Get in Touch</h2>
+
+                <ul class="contact-details">
+                    <li>📧 <a href="mailto:aayush@example.com">
+                        aayush@example.com
+                    </a></li>
+
+                    <li>📍 My hometown</li>
+
+                    <li>💡 Open to creative project ideas</li>
+                </ul>
+
+                <p class="contact-description">
+                    I enjoy meeting people who love learning,
+                    building, and sharing ideas.
+                </p>
+
+            </div>
+
+            <!-- Right Side: Contact Form -->
+            <div class="contact-form-container">
+
+                <h2>Send a Message</h2>
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Write your message..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit">
+                        Send Message ✉️
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Note -->
+        <p class="footer-note">
+            The sample form uses an email link. A real website should
+            use a properly configured form service or backend.
+        </p>
+
+    </section>
+
+    <script src="script.js"></script>
+    <footer>
+<div id="h">
+    <h2><b>Aayush</b></h2>
+    <p>Turning ideas into reality.</p><br>
+  <p id="s"> Made with ❤️ using HTML & CSS | © 2026</p>
+
+    </div></footer>
+
+</body>
+</html>
+```

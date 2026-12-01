@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+<style>
+   
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f6f8fb;
+    color: #101828;
+}
+
+/* Main section */
+.projects-section {
+    max-width: 1580px;
+    margin: 0 auto;
+    padding: 24px 28px;
+}
+
+/* Main heading */
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #101828;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 24px;
+    color: #61738f;
+    margin-bottom: 50px;
+}
+
+/* Projects grid */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+}
+
+/* Individual project card */
+.project-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 54px 38px 32px;
+    min-height: 480px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.09);
+}
+
+/* Project emoji */
+.project-icon {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+/* Project number badge */
+.project-number {
+    display: inline-block;
+    background-color: #ccf9e4;
+    color: #006b50;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    padding: 11px 16px;
+    border-radius: 9px;
+    margin-bottom: 22px;
+}
+
+/* Project title */
+.project-card h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #101828;
+}
+
+/* Project description */
+.description {
+    font-size: 20px;
+    line-height: 1.65;
+    color: #61738f;
+    margin-bottom: 24px;
+}
+
+/* Technology tags container */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Individual tags */
+.tags span {
+    display: inline-block;
+    background-color: #e0f2fe;
+    color: #0369a1;
+
+    font-size: 18px;
+    padding: 12px 16px;
+    border-radius: 30px;
+}
+
+/* Tablet screens */
+@media (max-width: 1100px) {
+    .projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .subtitle {
+        font-size: 21px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    .projects-section {
+        padding: 24px 18px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-bottom: 18px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+        margin-bottom: 30px;
+        line-height: 1.5;
+    }
+
+    .project-card {
+        padding: 32px 26px;
+        min-height: auto;
+    }
+
+    .project-icon {
+        font-size: 42px;
+        margin-bottom: 24px;
+    }
+
+    .project-number {
+        font-size: 16px;
+        margin-bottom: 18px;
+    }
+
+    .project-card h2 {
+        font-size: 23px;
+        margin-bottom: 16px;
+    }
+
+    .description {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .tags span {
+        font-size: 15px;
+        padding: 10px 14px;
+    }
+}
+ #navbar{
+            height:30px;
+            display: flex;
+            background-color:#101828;
+            
+            color: aliceblue;
+            justify-content: space-between;
+            padding: 10px 30px;
+            position: sticky;
+            top: 0%;
+        }
+        .navbutton{
+            color: aliceblue;
+            text-decoration: none;
+            margin: 10px;
+            height: auto;}
+
+</style>
+    
+</head>
+<body>
+    <div id="navbar">
+        <div>Aayush</div>
+        
+        <div>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.html" class="navbutton">Home</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.1.html" class="navbutton">About</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.2.html" class="navbutton">Skills</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.3.html"  class="navbutton">Projects</a>
+             <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.4.html" class="navbutton">Achivements</a>
+               <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.5.html" class="navbutton">Contact</a>
+     
+
+        </div>
+    </div>
+
+    <section class="projects-section">
+
+        <h1>My Projects 💻</h1>
+        <p class="subtitle">
+            Every project is a new opportunity to learn.
+        </p>
+
+        <div class="projects-container">
+
+            <!-- Project 01 -->
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <span class="project-number">PROJECT 01</span>
+
+                <h2>Personal Website</h2>
+
+                <p class="description">
+                    A personal website to introduce myself, share my
+                    interests, and display my work.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+            </div>
+
+            <!-- Project 02 -->
+            <div class="project-card">
+                <div class="project-icon">🎮</div>
+                <span class="project-number">PROJECT 02</span>
+
+                <h2>Fun Quiz</h2>
+
+                <p class="description">
+                    A quiz concept with questions about science, nature,
+                    technology, and general knowledge.
+                </p>
+
+                <div class="tags">
+                    <span>Design</span>
+                    <span>Logic</span>
+                </div>
+            </div>
+
+            <!-- Project 03 -->
+            <div class="project-card">
+                <div class="project-icon">🌱</div>
+                <span class="project-number">PROJECT 03</span>
+
+                <h2>Go Green</h2>
+
+                <p class="description">
+                    A website sharing simple ideas that help students
+                    protect the environment.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>Flexbox</span>
+                </div>
+            </div>
+
+            <!-- Project 04 -->
+            <div class="project-card">
+                <div class="project-icon">💰</div>
+                <span class="project-number">PROJECT 04</span>
+
+                <h2>My Budget Planner</h2>
+
+                <p class="description">
+                    A design concept that helps students understand
+                    savings, spending, and budgeting.
+                </p>
+
+                <div class="tags">
+                    <span>UI Design</span>
+                    <span>CSS</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
+```

@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Achievements</title>
+ <style>
+    css
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f6f8fb;
+    color: #101828;
+}
+
+/* Main achievements section */
+.achievements-section {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 28px 30px;
+}
+
+/* Main heading */
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: #101828;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 24px;
+    color: #61738f;
+    margin-bottom: 48px;
+}
+
+/* Timeline container */
+.timeline {
+    position: relative;
+    margin-left: 300px;
+    padding-left: 40px;
+}
+
+/* Green vertical timeline */
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 4px;
+    background-color: #10b981;
+}
+
+/* Timeline item */
+.timeline-item {
+    position: relative;
+    margin-bottom: 36px;
+}
+
+/* Green circular timeline markers */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -48px;
+    top: 40px;
+
+    width: 22px;
+    height: 22px;
+
+    background-color: #10b981;
+    border: 4px solid #f6f8fb;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+/* Achievement card */
+.achievement-card {
+    background-color: #ffffff;
+    padding: 36px 30px;
+    border-radius: 16px;
+    min-height: 182px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Hover animation */
+.achievement-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Achievement title */
+.achievement-card h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #101828;
+}
+
+/* Achievement description */
+.achievement-card p {
+    font-size: 23px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+/* Milestone label */
+.milestone {
+    display: inline-block;
+    font-size: 20px;
+    color: #111827;
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+    .timeline {
+        margin-left: 80px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .subtitle {
+        font-size: 21px;
+    }
+
+    .achievement-card h2 {
+        font-size: 24px;
+    }
+
+    .achievement-card p {
+        font-size: 19px;
+    }
+
+    .milestone {
+        font-size: 17px;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .achievements-section {
+        padding: 24px 18px;
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-bottom: 32px;
+    }
+
+    .timeline {
+        margin-left: 12px;
+        padding-left: 28px;
+    }
+
+    .timeline::before {
+        width: 3px;
+    }
+
+    .timeline-item {
+        margin-bottom: 24px;
+    }
+
+    .timeline-item::before {
+        left: -36px;
+        top: 30px;
+        width: 18px;
+        height: 18px;
+    }
+
+    .achievement-card {
+        padding: 28px 20px;
+        min-height: auto;
+        border-radius: 14px;
+    }
+
+    .achievement-card h2 {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+    .achievement-card p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .milestone {
+        font-size: 15px;
+    }
+}
+  #navbar{
+            height:30px;
+            display: flex;
+            background-color:#101828;
+            
+            color: aliceblue;
+            justify-content: space-between;
+            padding: 10px 30px;
+            position: sticky;
+            top: 0%;
+        }
+        .navbutton{
+            color: aliceblue;
+            text-decoration: none;
+            margin: 10px;
+            height: auto;
+        }  
+  #h{
+    background-color: #101828;
+    color: azure;
+    justify-content: space-between;
+   }   
+  #s{
+    text-align: center;
+     padding-bottom: 70px;
+  }
+   
+ </style>
+</head>
+<body>
+     <div id="navbar">
+        <div>Aayush</div>
+        
+        <div>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.html" class="navbutton">Home</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.1.html" class="navbutton">About</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.2.html" class="navbutton">Skills</a>
+            <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.3.html"  class="navbutton">Projects</a>
+             <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.4.html" class="navbutton">Achivements</a>
+              <a href="file:///c%3A/Users/Admin/Desktop/Web%20development/project3.1.html/project3.5.html" class="navbutton">Contact</a>
+             
+              
+     
+
+        </div>
+    </div>
+</div>
+
+    <section class="achievements-section">
+
+        <h1>Achievements 🏆</h1>
+
+        <p class="subtitle">
+            Celebrating the progress I make along the way.
+        </p>
+
+        <div class="timeline">
+
+            <!-- Achievement 1 -->
+            <div class="timeline-item">
+                <div class="achievement-card">
+                    <h2>🌐 Built My First Website</h2>
+
+                    <p>
+                        Created my first webpage using HTML and basic CSS.
+                    </p>
+
+                    <span class="milestone">Milestone 01</span>
+                </div>
+            </div>
+
+            <!-- Achievement 2 -->
+            <div class="timeline-item">
+                <div class="achievement-card">
+                    <h2>💻 Completed Coding Challenges</h2>
+
+                    <p>
+                        Practised logical thinking by solving beginner problems.
+                    </p>
+
+                    <span class="milestone">Milestone 02</span>
+                </div>
+            </div>
+
+            <!-- Achievement 3 -->
+            <div class="timeline-item">
+                <div class="achievement-card">
+                    <h2>🎨 Designed My Own Portfolio</h2>
+
+                    <p>
+                        Learned to arrange content using Flexbox and CSS positioning.
+                    </p>
+
+                    <span class="milestone">Milestone 03</span>
+                </div>
+            </div>
+
+            <!-- Achievement 4 -->
+            <div class="timeline-item">
+                <div class="achievement-card">
+                    <h2>🚀 My Next Goal</h2>
+
+                    <p>
+                        Build a useful website that solves a real-world problem.
+                    </p>
+
+                    <span class="milestone">Coming Soon</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <footer>
+<div id="h">
+    <h2><b>Aayush</b></h2>
+    <p>Turning ideas into reality.</p><br>
+  <p id="s"> Made with ❤️ using HTML & CSS | © 2026</p>
+
+    </div></footer>
+
+</div>
+
+</body>
+</html>
+```
